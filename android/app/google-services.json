@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "785420214489",
+    "project_id": "reciptrix",
+    "storage_bucket": "reciptrix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785420214489:android:f5fcc770918d40fe021ec8",
+        "android_client_info": {
+          "package_name": "com.example.reciptrix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoXJ6DQOIowOfcKBX2PGAT3CfV8FEPeVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

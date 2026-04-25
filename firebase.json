@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "reciptrix",
+          "appId": "1:785420214489:android:f5fcc770918d40fe021ec8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "reciptrix",
+          "appId": "1:785420214489:ios:2cf7fef43f9ad1e7021ec8",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "reciptrix",
+          "appId": "1:785420214489:ios:2cf7fef43f9ad1e7021ec8",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "reciptrix",
+          "configurations": {
+            "android": "1:785420214489:android:f5fcc770918d40fe021ec8",
+            "ios": "1:785420214489:ios:2cf7fef43f9ad1e7021ec8",
+            "macos": "1:785420214489:ios:2cf7fef43f9ad1e7021ec8",
+            "web": "1:785420214489:web:aa86f38646c68315021ec8",
+            "windows": "1:785420214489:web:6796d59c34f370ff021ec8"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
